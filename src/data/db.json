@@ -1,0 +1,15 @@
+{
+    "users": [
+        {
+            "id": "1",
+            "name": "John",
+            "lastname": "Doe"
+        }
+    ],
+    "todos": [
+        {
+            "id": "1",
+            "label": "Comprar Pan"
+        }
+    ]
+}
